@@ -1,0 +1,13 @@
+# Binary
+/go-visual
+*.exe
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Claude Code local settings
+.claude/
